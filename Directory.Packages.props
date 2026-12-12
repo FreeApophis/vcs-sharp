@@ -8,7 +8,7 @@
     <PackageVersion Include="Verify.XunitV3" Version="33.4.0" />
   </ItemGroup>
   <ItemGroup>
-    <PackageVersion Include="Funcky" Version="3.8.0" />
+    <PackageVersion Include="Funcky" Version="4.0.0" />
   </ItemGroup>
   <ItemGroup>
     <PackageVersion Include="FFMpegCore" Version="6.0.0" />
